@@ -1,0 +1,1 @@
+$(document).one('pointerdown keydown', () => console.log($("#trailer").prop("muted", false)))
