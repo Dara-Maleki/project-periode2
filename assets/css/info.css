@@ -1,0 +1,103 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: #111;
+    color: white;
+}
+
+header{
+    text-align: center;
+    padding: 50px;
+    background: linear-gradient(rgba(0,0,0,0.7),
+    rgba(0,0,0,0.7)),
+    url("images/maze.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+header h1{
+    font-size: 4rem;
+    margin-bottom: 10px;
+}
+
+header p{
+    font-size: 1.2rem;
+    color: #ddd;
+}
+
+.container{
+    width: 90%;
+    max-width: 1200px;
+    margin: 30px auto;
+}
+
+.info-section{
+    background: #1c1c1c;
+    border-left: 5px solid #4CAF50;
+    border-radius: 10px;
+    padding: 25px;
+    margin-bottom: 25px;
+}
+
+.info-section:hover{
+    transform: scale(1.02);
+    transition: 0.3s;
+}
+
+.info-section h2{
+    color: #4CAF50;
+    margin-bottom: 15px;
+}
+
+.info-section p,
+.info-section li{
+    color: #e0e0e0;
+    line-height: 1.8;
+}
+
+.character{
+    background-color: #2a2a2a;
+    padding: 15px;
+    margin-top: 15px;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+}
+.character:hover {
+    transform: scale(1.02);
+}
+
+.character h3{
+    color: #81C784;
+    margin-bottom: 8px;
+}
+
+ul,
+ol{
+    padding-left: 25px;
+}
+
+nav {
+    background-color: #000;
+    padding: 15px;
+    text-align: center;
+   
+}
+  
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    
+}
+
+nav a:hover {
+    color: #4CAF50;
+    transform: scale(1.1);
+}
